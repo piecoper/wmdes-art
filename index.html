@@ -10,13 +10,13 @@
 <meta property="og:locale" content="es_MX">
 <meta property="og:site_name" content="WMDES">
 <meta property="og:title" content="Software a medida, IA y experiencias 3D | WMDES">
-<meta property="og:description" content="WMDES es un estudio mexicano de ingeniería y diseño digital. Software a medida, inteligencia artificial, mundos 3D y control de activos. Desde 2012.">
+<meta property="og:description" content="WMDES es un estudio mexicano de ingeniería y diseño digital. Software a medida, inteligencia artificial, mundos 3D, control de activos e impresión 3D sobre pedido. Desde 2012.">
 <meta property="og:url" content="https://wmdes.art/">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Software a medida, IA y experiencias 3D | WMDES">
-<meta name="twitter:description" content="WMDES es un estudio mexicano de ingeniería y diseño digital. Software a medida, inteligencia artificial, mundos 3D y control de activos. Desde 2012.">
+<meta name="twitter:description" content="WMDES es un estudio mexicano de ingeniería y diseño digital. Software a medida, inteligencia artificial, mundos 3D, control de activos e impresión 3D sobre pedido. Desde 2012.">
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="WMDES es un estudio mexicano de ingeniería y diseño digital. Software a medida, inteligencia artificial, mundos 3D y control de activos. Desde 2012.">
+<meta name="description" content="WMDES es un estudio mexicano de ingeniería y diseño digital. Software a medida, inteligencia artificial, mundos 3D, control de activos e impresión 3D sobre pedido. Desde 2012.">
 <meta name="theme-color" content="#08090b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -205,6 +205,75 @@ h1,h2,h3{margin:0;font-weight:500;letter-spacing:-.035em;line-height:.98;text-wr
 .svc p{margin:1.6rem 0 0;color:rgba(231,231,227,.7);font-size:.93rem}
 .svc .n{font-family:var(--f-mono);font-size:.62rem;letter-spacing:.14em;color:var(--crystal);display:block;margin-bottom:.6rem}
 
+/* ---------- Impresión 3D ---------- */
+.print{padding-block:14vh 16vh}
+.print .sec-head h2,.resto .sec-head h2{max-width:11ch}
+.print .sec-head p,.resto .sec-head p{font-size:1.08rem;max-width:40ch}
+.film{position:relative;border-radius:14px;overflow:hidden;background:#0b0c0f;aspect-ratio:16/9}
+.film video{width:100%;height:100%;object-fit:cover}
+.film button{position:absolute;right:14px;top:14px;font-family:var(--f-mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;min-height:44px;padding:.5rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(8,9,11,.6);color:#fff;cursor:pointer}
+.film button:hover{background:var(--bone);color:var(--ink)}
+.makes{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1fr);gap:28px 12px;margin-top:12px}
+.make{min-width:0;display:flex;flex-direction:column}
+.make img{width:100%;height:clamp(220px,25vw,380px);object-fit:cover;border-radius:14px;background:#0b0c0f}
+.make h3{font-size:clamp(1.4rem,2.2vw,2rem);letter-spacing:-.025em;margin:1.2rem 0 .5rem}
+.make p{margin:0 0 1.2rem;color:#4a4e54;font-size:.98rem;max-width:44ch}
+.make .link-arrow{align-self:flex-start;margin-top:auto}
+@media (max-width:820px){.makes{grid-template-columns:1fr;gap:40px;margin-top:28px}.make img{height:auto;aspect-ratio:4/3}.film{margin-inline:-12px}}
+
+/* ---------- Solución para restaurantes ---------- */
+.resto{padding-block:14vh 16vh}
+.demo{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(270px,.8fr) minmax(230px,.75fr);gap:12px;align-items:stretch}
+.demo>div{position:relative;min-width:0;border-radius:14px;background:#121418;overflow:hidden}
+.d-3d{min-height:600px;background:radial-gradient(90% 70% at 50% 58%,#2a3038,#121418 75%)!important}
+#resto3d{position:absolute;inset:0;width:100%;height:100%;cursor:grab;touch-action:pan-y}
+#resto3d:active{cursor:grabbing}
+.d-tabs{position:absolute;left:14px;right:14px;top:14px;display:flex;flex-wrap:wrap;gap:8px;z-index:1}
+.d-tabs button{font:500 .92rem var(--f-sans);min-height:44px;padding:.4rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:rgba(8,9,11,.4);color:var(--bone);cursor:pointer}
+.d-tabs button[aria-pressed=true]{background:var(--bone);color:var(--ink);border-color:var(--bone)}
+.d-note{position:absolute;left:20px;right:20px;bottom:16px;margin:0;font-size:.9rem;color:rgba(231,231,227,.72);pointer-events:none}
+.d-phone{display:grid;place-items:center;padding:22px 14px}
+.ph{width:min(100%,272px);height:556px;border-radius:36px;border:8px solid #2a2e35;background:#faf6ee;color:#15171b;overflow:hidden;display:flex;flex-direction:column}
+.ph [hidden]{display:none!important}
+.ph button{font:600 1rem var(--f-sans);min-height:48px;border:0;border-radius:999px;cursor:pointer}
+.ph button:focus-visible,.tk button:focus-visible{outline-color:#1487cf}
+.ph-lock{flex:1;display:flex;flex-direction:column;justify-content:space-between;align-items:center;text-align:center;padding:64px 20px 24px;background:#15171b;color:#fff}
+.ph-lock b{font-size:3.6rem;font-weight:600;letter-spacing:-.05em;line-height:1}
+.ph-lock p{margin:0 0 1rem;color:rgba(255,255,255,.75)}
+.ph-lock button{width:100%;background:var(--crystal);color:#08090b}
+.ph-menu{flex:1;display:flex;flex-direction:column;min-height:0}
+.ph-head{background:#b8431f;color:#fff;padding:26px 20px 16px;line-height:1.25}
+.ph-head b{display:block;font-size:1.5rem;letter-spacing:-.03em;font-weight:600}
+.ph-menu ul{list-style:none;margin:0;padding:12px;display:grid;gap:8px;flex:1;align-content:start}
+.ph-menu li{display:flex;align-items:center;justify-content:space-between;gap:.5rem;background:#fff;border-radius:12px;padding:8px 8px 8px 14px;font-weight:500;line-height:1.2}
+.ph-menu li button{width:48px;flex:none;background:#efe6d6;color:#15171b;font-size:1.15rem}
+.ph-menu li button.on{background:#1d7a46;color:#fff}
+.ph-send{margin:0 12px 16px;background:#15171b;color:#fff}
+.ph-send:disabled{background:#d6cfc1;color:#6a6458;cursor:default}
+.ph-end{flex:1;display:flex;flex-direction:column;justify-content:center;gap:.8rem;padding:24px 20px;text-align:center}
+.ph-end b{font-size:1.7rem;letter-spacing:-.03em;line-height:1.1;font-weight:600}
+.ph-end p{margin:0}
+.ph-end.ok{background:#1d7a46;color:#fff}
+.ph-end button{background:#fff;color:#15171b;margin-top:1rem}
+.d-kit{display:flex;flex-direction:column;padding:20px}
+.d-kit h3{font-size:1.3rem;letter-spacing:-.02em}
+.d-kit>p{margin:.8rem 0 0;color:rgba(231,231,227,.68);font-size:.95rem}
+.tk{margin-top:22px;background:#f7f5ef;color:#15171b;padding:18px 16px 16px;border-radius:3px;animation:tk .7s cubic-bezier(.2,.8,.2,1)}
+.tk[hidden]{display:none}
+@keyframes tk{from{clip-path:inset(100% 0 0 0);transform:translateY(-30px)}to{clip-path:inset(0);transform:none}}
+.tk b{display:flex;justify-content:space-between;font-size:1.05rem;border-bottom:1px solid var(--line-l);padding-bottom:.6rem}
+.tk ul{list-style:none;margin:.7rem 0 1rem;padding:0;display:grid;gap:.35rem}
+.tk button{width:100%;min-height:46px;border:0;border-radius:999px;font:600 .95rem var(--f-sans);background:#1d7a46;color:#fff;cursor:pointer}
+.tk button:disabled{background:#d9e8df;color:#175c36;cursor:default}
+.r-foot{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem;margin-top:5vh}
+.r-foot h3{font-size:1.15rem;letter-spacing:-.015em;margin-bottom:.5rem}
+.r-foot p{margin:0;color:rgba(231,231,227,.68);font-size:.98rem;max-width:36ch}
+.r-cta{display:flex;flex-wrap:wrap;gap:1rem 1.4rem;align-items:center;margin-top:5vh}
+.r-cta p{margin:0;color:rgba(231,231,227,.6);font-size:.92rem}
+@media (max-width:1080px){.demo{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.d-3d{grid-column:1/-1;min-height:min(560px,120vw)}}
+@media (max-width:640px){.demo,.r-foot{grid-template-columns:1fr}.r-foot{gap:1.6rem}.d-3d{min-height:440px}}
+@media (prefers-reduced-motion:reduce){.tk{animation:none}}
+
 /* ---------- Proceso ---------- */
 .process{padding-block:16vh}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line-l)}
@@ -293,6 +362,7 @@ footer{padding-block:6vh calc(3vh + env(safe-area-inset-bottom,0px));border-top:
   <nav class="nav-links" aria-label="Secciones">
     <a href="#trabajo">Trabajo</a>
     <a href="#servicios">Servicios</a>
+    <a href="#impresion-3d">Impresión 3D</a>
     <a href="#estudio">Estudio</a>
     <a href="#contacto" class="pill">Hablemos</a>
   </nav>
@@ -342,7 +412,7 @@ footer{padding-block:6vh calc(3vh + env(safe-area-inset-bottom,0px));border-top:
       <div class="fact-grid">
         <div class="fact k1 rv pre"><span class="label">Desde</span><div><div class="num">2012</div><p>Más de una década creando proyectos pioneros en México.</p></div></div>
         <div class="fact k2 rv pre"><span class="label">Patente</span><div><div class="num">01</div><p>MISSER MAX: cerradura electromecánica con tecnología patentada.</p></div></div>
-        <div class="fact k3 rv pre"><span class="label">Servicios</span><div><div class="num">12</div><p>De software a la medida a control de activos con QR.</p></div></div>
+        <div class="fact k3 rv pre"><span class="label">Servicios</span><div><div class="num">13</div><p>De software a la medida a piezas impresas en 3D.</p></div></div>
         <div class="fact k4 rv pre"><span class="label">Piezas en 3D</span><div><div class="num">297</div><p>Catalogadas e interactivas en Atlas Montacargas 3D.</p></div><img src="assets/wm-logo.webp" alt="" width="900" height="716" loading="lazy"></div>
       </div>
     </div>
@@ -410,9 +480,50 @@ footer{padding-block:6vh calc(3vh + env(safe-area-inset-bottom,0px));border-top:
       <div class="svc-words" id="svcWords" aria-label="Software, I.A., Mundos 3D, Control">
         <span class="ln">SOFTWARE</span><span class="ln">I.A.</span><span class="ln">MUNDOS 3D</span><span class="ln">CONTROL</span>
       </div>
-      <div class="svc-cards" id="svcCards"><article class="svc"><span class="n">01 · MÓDULO A</span><div class="svc-top"><h3>Software a medida</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 2 12l6 6M16 6l6 6-6 6M14 3l-4 18"/></svg></div><p>Sistemas para la operación real de tu empresa, del primer boceto a producción.</p></article><article class="svc"><span class="n">02 · MÓDULO B</span><div class="svc-top"><h3>CRM y ERP</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.5 2.7-5.5 6-5.5s6 2 6 5.5"/><circle cx="17.5" cy="9" r="2.4"/><path d="M16 14.6c3 .2 5 1.9 5 4.9"/></svg></div><p>Clientes, ventas, inventario, compras y procesos en un solo lugar.</p></article><article class="svc"><span class="n">03 · MÓDULO C</span><div class="svc-top"><h3>Agentes telefónicos con IA</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2"/><path d="M15 3.5a6 6 0 0 1 5.5 5.5M15 7a2.6 2.6 0 0 1 2 2"/></svg></div><p>Agentes de voz que contestan, agendan y dan seguimiento las 24 horas.</p></article><article class="svc"><span class="n">04 · MÓDULO D</span><div class="svc-top"><h3>Chatbots y WhatsApp</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg></div><p>Asistentes que atienden clientes, cotizan y levantan pedidos por chat.</p></article><article class="svc"><span class="n">05 · MÓDULO E</span><div class="svc-top"><h3>Automatización con IA</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></div><p>Procesos repetitivos que se hacen solos: reportes, captura, correos y alertas.</p></article><article class="svc"><span class="n">06 · MÓDULO F</span><div class="svc-top"><h3>Apps móviles</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></div><p>Aplicaciones para tu equipo en campo y tus clientes, en Android y iPhone.</p></article><article class="svc"><span class="n">07 · MÓDULO G</span><div class="svc-top"><h3>Mundos 3D y WebGL</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 21 7.5v9L12 21.5 3 16.5v-9z"/><path d="M3 7.5 12 12.5l9-5M12 12.5v9"/></svg></div><p>Modelos que se giran, se separan y se explican solos, en el navegador.</p></article><article class="svc"><span class="n">08 · MÓDULO H</span><div class="svc-top"><h3>Simuladores y capacitación</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M12 3v6.5M4.5 16.5l5.4-3M19.5 16.5l-5.4-3"/></svg></div><p>Entrenamiento interactivo para aprender antes de tocar el equipo.</p></article><article class="svc"><span class="n">09 · MÓDULO I</span><div class="svc-top"><h3>Tableros y datos</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M6 17v-5M11 17V7M16 17v-8M21 17V4"/></svg></div><p>Indicadores en tiempo real para decidir con números, no con suposiciones.</p></article><article class="svc"><span class="n">10 · MÓDULO J</span><div class="svc-top"><h3>Control de acceso y seguridad</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10.5" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5M12 14.5v3"/></svg></div><p>Hardware, sensores y comunicaciones integrados. Nuestra raíz desde RUY.</p></article><article class="svc"><span class="n">11 · MÓDULO K</span><div class="svc-top"><h3>Web, marca y animación 3D</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4.5 19.5 9.5 10 19H5v-5z"/><path d="M12.5 6.5l5 5"/></svg></div><p>Sitios, tiendas en línea, menús interactivos, identidad y animación.</p></article><article class="svc"><span class="n">12 · MÓDULO L</span><div class="svc-top"><h3>QR con geolocalización</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM18 18h3v3h-3zM18 14h3M14 18v3"/></svg></div><p>Control de cualquier activo a bajo costo: quién lo escaneó, cuándo y dónde.</p></article></div>
+      <div class="svc-cards" id="svcCards"><article class="svc"><span class="n">01 · MÓDULO A</span><div class="svc-top"><h3>Software a medida</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6 2 12l6 6M16 6l6 6-6 6M14 3l-4 18"/></svg></div><p>Sistemas para la operación real de tu empresa, del primer boceto a producción.</p></article><article class="svc"><span class="n">02 · MÓDULO B</span><div class="svc-top"><h3>CRM y ERP</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.5 2.7-5.5 6-5.5s6 2 6 5.5"/><circle cx="17.5" cy="9" r="2.4"/><path d="M16 14.6c3 .2 5 1.9 5 4.9"/></svg></div><p>Clientes, ventas, inventario, compras y procesos en un solo lugar.</p></article><article class="svc"><span class="n">03 · MÓDULO C</span><div class="svc-top"><h3>Agentes telefónicos con IA</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2"/><path d="M15 3.5a6 6 0 0 1 5.5 5.5M15 7a2.6 2.6 0 0 1 2 2"/></svg></div><p>Agentes de voz que contestan, agendan y dan seguimiento las 24 horas.</p></article><article class="svc"><span class="n">04 · MÓDULO D</span><div class="svc-top"><h3>Chatbots y WhatsApp</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg></div><p>Asistentes que atienden clientes, cotizan y levantan pedidos por chat.</p></article><article class="svc"><span class="n">05 · MÓDULO E</span><div class="svc-top"><h3>Automatización con IA</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></div><p>Procesos repetitivos que se hacen solos: reportes, captura, correos y alertas.</p></article><article class="svc"><span class="n">06 · MÓDULO F</span><div class="svc-top"><h3>Apps móviles</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></div><p>Aplicaciones para tu equipo en campo y tus clientes, en Android y iPhone.</p></article><article class="svc"><span class="n">07 · MÓDULO G</span><div class="svc-top"><h3>Mundos 3D y WebGL</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 21 7.5v9L12 21.5 3 16.5v-9z"/><path d="M3 7.5 12 12.5l9-5M12 12.5v9"/></svg></div><p>Modelos que se giran, se separan y se explican solos, en el navegador.</p></article><article class="svc"><span class="n">08 · MÓDULO H</span><div class="svc-top"><h3>Simuladores y capacitación</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M12 3v6.5M4.5 16.5l5.4-3M19.5 16.5l-5.4-3"/></svg></div><p>Entrenamiento interactivo para aprender antes de tocar el equipo.</p></article><article class="svc"><span class="n">09 · MÓDULO I</span><div class="svc-top"><h3>Tableros y datos</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18"/><path d="M6 17v-5M11 17V7M16 17v-8M21 17V4"/></svg></div><p>Indicadores en tiempo real para decidir con números, no con suposiciones.</p></article><article class="svc"><span class="n">10 · MÓDULO J</span><div class="svc-top"><h3>Control de acceso y seguridad</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10.5" rx="2"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5M12 14.5v3"/></svg></div><p>Hardware, sensores y comunicaciones integrados. Nuestra raíz desde RUY.</p></article><article class="svc"><span class="n">11 · MÓDULO K</span><div class="svc-top"><h3>Web, marca y animación 3D</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4.5 19.5 9.5 10 19H5v-5z"/><path d="M12.5 6.5l5 5"/></svg></div><p>Sitios, tiendas en línea, menús interactivos, identidad y animación.</p></article><article class="svc"><span class="n">12 · MÓDULO L</span><div class="svc-top"><h3>QR con geolocalización</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3v3h-3zM18 18h3v3h-3zM18 14h3M14 18v3"/></svg></div><p>Control de cualquier activo a bajo costo: quién lo escaneó, cuándo y dónde.</p></article><article class="svc"><span class="n">13 · MÓDULO M</span><div class="svc-top"><h3>Impresión 3D</h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V3h16v18M4 7h16M10 7v3l2 2 2-2V7M7 18h10M8 15.5h8M2 21h20"/></svg></div><p>Piezas a la medida, regalos personalizados y objetos conectados con NFC.</p></article></div>
       <div class="svc-foot"><span class="label">✦ Disciplinas distintas, un mismo estándar</span><a class="link-arrow" href="#contacto">Cotizar <span>→</span></a></div>
     </div>
+  </section>
+
+  <div class="stripes to-light" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+  <!-- IMPRESIÓN 3D -->
+  <section class="print light wrap" id="impresion-3d" aria-label="Impresión 3D">
+    <div class="sec-head"><h2 class="rv pre">De lo digital a la realidad.</h2><p class="rv pre">Sumamos impresión 3D al estudio. Tú traes la idea, un boceto o la pieza que se rompió; nosotros la modelamos y la imprimimos sobre pedido.</p></div>
+    <div class="film rv pre"><video class="lazyvid" id="filmV" data-src="assets/impresion-3d.mp4" poster="assets/impresion-3d.jpg" muted loop playsinline preload="none" aria-label="Animación: una impresora 3D fabrica un corazón con nombres, un engrane y un servilletero que abre el menú de un restaurante en el celular"></video><button type="button" id="filmB">Pausar</button></div>
+    <div class="makes">
+      <article class="make rv pre"><img src="assets/print-regalo.jpg" alt="Modelo 3D de un corazón rojo con los nombres Ana y Luis en relieve" width="1100" height="720" loading="lazy"><h3>Regalos con nombre</h3><p>Corazones, llaveros, letreros y figuras con los nombres, la fecha o la frase que tú quieras. Ya puedes apartar el tuyo para San Valentín, el 14 de febrero.</p><a class="link-arrow" href="https://wa.me/525535802844?text=Hola%20WMDES%2C%20quiero%20apartar%20un%20regalo%20personalizado%20en%20impresi%C3%B3n%203D%20para%20San%20Valent%C3%ADn." target="_blank" rel="noopener">Apartar mi regalo <span>→</span></a></article>
+      <article class="make rv pre"><img src="assets/print-pieza.jpg" alt="Modelo 3D de un engrane amarillo sobre la cama de la impresora" width="800" height="720" loading="lazy"><h3>Piezas a la medida</h3><p>Soportes, tapas, engranes y repuestos que ya no se consiguen, hechos a tus medidas.</p><a class="link-arrow" href="https://wa.me/525535802844?text=Hola%20WMDES%2C%20necesito%20una%20pieza%20a%20la%20medida%20en%20impresi%C3%B3n%203D.%20Les%20comparto%20fotos%20y%20medidas." target="_blank" rel="noopener">Cotizar mi pieza <span>→</span></a></article>
+      <article class="make rv pre"><img src="assets/print-marca.jpg" alt="Modelo 3D de un servilletero naranja con logotipo de restaurante" width="800" height="720" loading="lazy"><h3>Objetos para tu negocio</h3><p>Prototipos, exhibidores y artículos con tu logotipo, que también pueden conectarse a tu página.</p><a class="link-arrow" href="#restaurantes">Ver un ejemplo <span>→</span></a></article>
+    </div>
+  </section>
+
+  <div class="stripes to-dark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+  <!-- SOLUCIÓN PARA RESTAURANTES -->
+  <section class="resto dark wrap" id="restaurantes" aria-label="Solución para restaurantes">
+    <div class="sec-head"><h2 class="rv pre">De la realidad a lo digital.</h2><p class="rv pre">Un servilletero que toma la orden. El comensal acerca su celular, abre el menú, pide, y la comanda llega a la cocina. Pruébalo aquí.</p></div>
+    <div class="demo" id="demo">
+      <div class="d-3d">
+        <canvas id="resto3d" role="img" aria-label="Modelo 3D del servilletero con NFC y de la placa con código. Arrastra para girarlo."></canvas>
+        <div class="d-tabs"><button type="button" data-obj="0" aria-pressed="true">Servilletero</button><button type="button" data-obj="1" aria-pressed="false">Placa con código</button></div>
+        <p class="d-note" id="dNote">El chip va dentro de la pieza impresa. Arrastra para girarla.</p>
+      </div>
+      <div class="d-phone"><div class="ph" id="ph">
+        <div class="ph-lock" data-s="0"><b>8:42</b><div><p id="phHint">Tu mesa ya tiene el menú</p><button type="button" id="phTap">Acercar celular</button></div></div>
+        <div class="ph-menu" data-s="1" hidden><div class="ph-head"><b tabindex="-1">La Casona</b>Mesa 4</div><ul id="phList"></ul><button type="button" class="ph-send" id="phSend" disabled>Elige un platillo</button></div>
+        <div class="ph-end" data-s="2" hidden><b tabindex="-1">Orden enviada</b><p>Esperando la confirmación de la cocina.</p></div>
+        <div class="ph-end ok" data-s="3" hidden><b tabindex="-1">Confirmado</b><p>La cocina ya prepara tu pedido.</p><button type="button" id="phAgain">Repetir</button></div>
+      </div></div>
+      <div class="d-kit"><h3>En la cocina</h3><p id="kMsg" role="status">Aquí aparece la comanda en cuanto la mesa la envía.</p>
+        <div class="tk" id="tk" hidden><b><span>Comanda</span><span>Mesa 4</span></b><ul id="tkList"></ul><button type="button" id="tkOk">Confirmar pedido</button></div></div>
+    </div>
+    <div class="r-foot">
+      <div class="rv pre"><h3>La pieza</h3><p>Servilletero o placa de mesa, impresos en 3D con el logotipo y los colores de tu restaurante.</p></div>
+      <div class="rv pre"><h3>El menú</h3><p>Tu página con platillos y pedidos. Se abre con NFC o con el código, sin descargar una aplicación.</p></div>
+      <div class="rv pre"><h3>La comanda</h3><p>La cocina recibe la orden con su número de mesa, la confirma y el comensal lo ve en su celular.</p></div>
+    </div>
+    <div class="r-cta"><a class="pill solid" href="https://wa.me/525535802844?text=Hola%20WMDES%2C%20me%20interesa%20el%20servilletero%20con%20NFC%2C%20men%C3%BA%20digital%20y%20comandas%20para%20mi%20restaurante." target="_blank" rel="noopener">Lo quiero en mi restaurante</a><p>La Casona es un restaurante de ejemplo.</p></div>
   </section>
 
   <div class="stripes to-light" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
@@ -445,7 +556,7 @@ footer{padding-block:6vh calc(3vh + env(safe-area-inset-bottom,0px));border-top:
         <label for="fName">Nombre<input id="fName" name="nombre" autocomplete="name" required></label>
         <label for="fType">Servicio
           <select id="fType" name="tipo">
-            <option>Software a medida</option><option>Agente telefónico con IA</option><option>Chatbot o WhatsApp</option><option>Automatización con IA</option><option>App móvil</option><option>CRM o ERP</option><option>Mundo 3D / simulador</option><option>QR y control de activos</option><option>Control de acceso</option><option>Web y marca</option><option>Otra cosa</option>
+            <option>Software a medida</option><option>Agente telefónico con IA</option><option>Chatbot o WhatsApp</option><option>Automatización con IA</option><option>App móvil</option><option>CRM o ERP</option><option>Mundo 3D / simulador</option><option>QR y control de activos</option><option>Control de acceso</option><option>Web y marca</option><option>Impresión 3D sobre pedido</option><option>Menú NFC y comandas para restaurante</option><option>Otra cosa</option>
           </select>
         </label>
         <label class="full" for="fIdea">Tu idea<textarea id="fIdea" name="idea" required placeholder="Ej. un sistema que muestre en 3D dónde está cada equipo de mi flotilla"></textarea></label>
@@ -463,7 +574,7 @@ footer{padding-block:6vh calc(3vh + env(safe-area-inset-bottom,0px));border-top:
 <footer class="dark wrap">
   <div class="foot-cols">
     <div><p>Estudio mexicano de ingeniería y diseño digital. Aterrizamos tus ideas y las hacemos de otro mundo.</p></div>
-    <div><span class="label" style="color:rgba(231,231,227,.5)">Estudio</span><ul><li><a href="#trabajo">Trabajo</a></li><li><a href="#servicios">Servicios</a></li><li><a href="#estudio">Nosotros</a></li></ul></div>
+    <div><span class="label" style="color:rgba(231,231,227,.5)">Estudio</span><ul><li><a href="#trabajo">Trabajo</a></li><li><a href="#servicios">Servicios</a></li><li><a href="#impresion-3d">Impresión 3D</a></li><li><a href="#restaurantes">Restaurantes</a></li><li><a href="#estudio">Nosotros</a></li></ul></div>
     <div><span class="label" style="color:rgba(231,231,227,.5)">Contacto</span><ul><li><a href="https://wa.me/525535802844" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="https://www.facebook.com/wmdes" target="_blank" rel="noopener">Facebook</a></li><li><a href="#contacto">Cotizar</a></li></ul></div>
     <div><span class="label" style="color:rgba(231,231,227,.5)">Legal</span><ul><li><a href="#privacidad" class="pv-link">Aviso de privacidad</a></li></ul></div>
   </div>
@@ -507,6 +618,7 @@ footer{padding-block:6vh calc(3vh + env(safe-area-inset-bottom,0px));border-top:
 
 <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="assets/impresion3d.js"></script>
 <script>
 (() => {
   document.documentElement.classList.add('js');
@@ -636,6 +748,60 @@ footer{padding-block:6vh calc(3vh + env(safe-area-inset-bottom,0px));border-top:
     requestAnimationFrame(loop);
   })();
 
+  /* ---------- Impresión 3D: pausa del video ---------- */
+  (function(){const v=document.getElementById('filmV'),b=document.getElementById('filmB');let held=reduce;
+    const lab=()=>b.textContent=v.paused?'Reproducir':'Pausar'; v.addEventListener('play',()=>{if(held)v.pause();lab();}); v.addEventListener('pause',lab); lab();
+    b.addEventListener('click',()=>{if(!v.src)v.src=v.dataset.src;held=!v.paused;if(held)v.pause();else v.play().catch(()=>{});});})();
+
+  /* ---------- Restaurantes: demostración mesa → cocina ---------- */
+  const resto={pulse:0,obj:0};
+  (function(){
+    const $=id=>document.getElementById(id), D=['Sopa de tortilla','Tacos de pescado','Enchiladas','Agua de jamaica']; let q=D.map(()=>0);
+    const list=$('phList'), send=$('phSend'), tk=$('tk'), ok=$('tkOk'), msg=$('kMsg');
+    const go=(n,focus)=>{document.querySelectorAll('#ph [data-s]').forEach(e=>{e.hidden=+e.dataset.s!==n;if(!e.hidden&&focus){const f=e.querySelector('[tabindex="-1"]')||e.querySelector('button');if(f)f.focus({preventScroll:true});}});};
+    const upd=()=>{list.querySelectorAll('button').forEach((b,i)=>{b.textContent=q[i]||'+';b.classList.toggle('on',q[i]>0);b.setAttribute('aria-label',`Agregar ${D[i]}, llevas ${q[i]}`);});const n=q.reduce((a,b)=>a+b,0);send.disabled=!n;send.textContent=n?`Enviar a cocina (${n})`:'Elige un platillo';};
+    D.forEach((d,i)=>{const li=document.createElement('li'),b=document.createElement('button');b.type='button';li.append(d,b);list.append(li);b.addEventListener('click',()=>{q[i]=(q[i]+1)%10;upd();});}); upd();
+    $('phTap').addEventListener('click',()=>{resto.pulse=performance.now();setTimeout(()=>go(1,true),reduce?0:750);});
+    send.addEventListener('click',()=>{go(2,true);$('tkList').replaceChildren(...q.flatMap((n,i)=>n?[Object.assign(document.createElement('li'),{textContent:`${n}  ${D[i]}`})]:[]));ok.disabled=false;ok.textContent='Confirmar pedido';
+      setTimeout(()=>{tk.hidden=false;msg.textContent='Llegó una orden. Confírmala para avisar a la mesa.';if(innerWidth<=640)tk.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});},reduce?0:600);});
+    ok.addEventListener('click',()=>{ok.disabled=true;ok.textContent='Pedido confirmado';msg.textContent='La mesa ya recibió la confirmación en su celular.';go(3);if(innerWidth<=640)$('ph').scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});});
+    $('phAgain').addEventListener('click',()=>{q=D.map(()=>0);upd();tk.hidden=true;msg.textContent='Aquí aparece la comanda en cuanto la mesa la envía.';go(0,true);});
+    const N=['El chip va dentro de la pieza impresa. Arrastra para girarla.','El código funciona: escanéalo con tu celular.'], tap=['Acercar celular','Escanear código'];
+    const tabs=[...document.querySelectorAll('[data-obj]')]; tabs.forEach(b=>b.addEventListener('click',()=>{resto.obj=+b.dataset.obj;tabs.forEach(o=>o.setAttribute('aria-pressed',String(o===b)));$('dNote').textContent=N[resto.obj];$('phTap').textContent=tap[resto.obj];if(resto.wake)resto.wake();}));
+  })();
+  (function(){
+    const cvs=document.getElementById('resto3d'); if(!window.THREE||!window.WM3D) return; let started=false, vis=false;
+    async function start(){
+      try{await Promise.all([document.fonts.load('600 40px Geist'),document.fonts.load('500 40px Geist')]);}catch(e){}
+      const T=THREE; let R; try{R=new T.WebGLRenderer({canvas:cvs,antialias:true,alpha:true});}catch(e){return;}
+      const K=WM3D(T); R.setPixelRatio(Math.min(devicePixelRatio||1,2)); R.outputEncoding=T.sRGBEncoding; R.toneMapping=T.ACESFilmicToneMapping; R.shadowMap.enabled=true; R.shadowMap.type=T.PCFSoftShadowMap;
+      const S=new T.Scene(), C=new T.PerspectiveCamera(30,1,.1,60); S.environment=K.studio(R);
+      const key=new T.DirectionalLight(0xfff1e2,1.35); key.position.set(-4,8,6); key.castShadow=true; key.shadow.mapSize.set(1024,1024); Object.assign(key.shadow.camera,{left:-5,right:5,top:5,bottom:-5}); key.shadow.normalBias=.03; key.shadow.radius=5; S.add(key);
+      const rim=new T.DirectionalLight(0x7fcdff,.9); rim.position.set(5,4,-6); S.add(rim);
+      const fl=new T.Mesh(new T.PlaneGeometry(30,30),new T.ShadowMaterial({opacity:.45})); fl.rotation.x=-Math.PI/2; fl.receiveShadow=true; S.add(fl);
+      const hold=K.holder(), objs=[hold.group,K.plaque().group]; objs[1].scale.setScalar(.84); objs.forEach(o=>S.add(o));
+      const rings=[0,1,2].map(()=>{const m=new T.Mesh(new T.RingGeometry(.965,1,64),new T.MeshBasicMaterial({color:0x4cc3ff,transparent:true,depthWrite:false,side:T.DoubleSide}));m.visible=false;m.position.z=1.1;return m;});
+      const front=new T.Group(); rings.forEach(r=>front.add(r)); S.add(front);
+      let W=0,H=0; const rs=()=>{W=cvs.clientWidth;H=cvs.clientHeight;R.setSize(W,H,false);C.aspect=W/H;const d=Math.max(9.6,7.9/C.aspect+2);C.position.set(0,1.7+d*.17,d);C.lookAt(0,1.72,0);C.updateProjectionMatrix();draw=true;};
+      let ry=-.42, v=0, drag=null, shown=0, grow=reduce?1:0, last=0, draw=true, run=false; resto.wake=()=>{draw=true;};
+      cvs.addEventListener('pointerdown',e=>{drag=e.clientX;v=0;cvs.setPointerCapture(e.pointerId);});
+      cvs.addEventListener('pointermove',e=>{if(drag===null)return;v=(e.clientX-drag)*.008;ry+=v;drag=e.clientX;draw=true;});
+      ['pointerup','pointercancel'].forEach(n=>cvs.addEventListener(n,()=>{drag=null;}));
+      rs(); addEventListener('resize',rs);
+      function loop(t){
+        if(!vis){run=false;return;} requestAnimationFrame(loop); const dt=Math.min(.05,(t-last)/1000||0); last=t;
+        if(drag===null&&!reduce){v*=.94;ry+=v;ry+=(Math.sin(t/2600)*.42-ry)*(Math.abs(v)<.002?.012:0);}
+        if(shown!==resto.obj){shown=resto.obj;ry=-.3;v=0;}
+        if(grow<1){grow=Math.min(1,grow+dt/2.6);hold.body.userData.setHeight(hold.height*grow+.001);} hold.napkins.visible=hold.tag.visible=grow>=1;
+        objs.forEach((o,i)=>{o.visible=i===shown;o.rotation.y=ry;}); front.rotation.y=ry; front.position.y=shown?2:1.2;
+        let ringing=false; rings.forEach((r,i)=>{const k=(t-resto.pulse-i*170)/700;r.visible=resto.pulse>0&&k>0&&k<1;if(r.visible){ringing=true;r.scale.setScalar(.3+k*1.5);r.material.opacity=1-k;}});
+        if(!reduce||draw||ringing||drag!==null){R.render(S,C);draw=false;}
+      }
+      resto.play=()=>{if(!run){run=true;last=0;draw=true;requestAnimationFrame(loop);}}; if(vis)resto.play();
+    }
+    new IntersectionObserver(es=>{vis=es[es.length-1].isIntersecting;if(vis){if(!started){started=true;start();}else if(resto.play)resto.play();}},{rootMargin:'100px'}).observe(cvs);
+  })();
+
   /* ---------- Formulario → WhatsApp ---------- */
   const form=document.getElementById('ideaForm'), wa=document.getElementById('waLink'), st=document.getElementById('fStatus');
   form.addEventListener('submit',e=>{e.preventDefault();const n=form.nombre.value.trim(),idea=form.idea.value.trim(),t=form.tipo.value;
@@ -714,10 +880,11 @@ footer{padding-block:6vh calc(3vh + env(safe-area-inset-bottom,0px));border-top:
     for(let i=1;i<=steps;i++) drop(lastX+dx*i/steps,lastY+dy*i/steps,.018,str*(.35+.65*sp));
     lastX=x; lastY=y;
   }
-  addEventListener('pointermove',e=>{ if(e.pointerType==='mouse') trail(e.clientX,e.clientY,.06); },{passive:true});
-  addEventListener('pointerdown',e=>{ drop(e.clientX,e.clientY,.055,.45); lastX=e.clientX; lastY=e.clientY; },{passive:true});
+  const calm=e=>e.target.closest&&e.target.closest('.demo'); // sin ondas sobre la demostración, para que se lea
+  addEventListener('pointermove',e=>{ if(e.pointerType==='mouse'&&!calm(e)) trail(e.clientX,e.clientY,.06); },{passive:true});
+  addEventListener('pointerdown',e=>{ if(calm(e)) return; drop(e.clientX,e.clientY,.055,.45); lastX=e.clientX; lastY=e.clientY; },{passive:true});
   addEventListener('touchstart',e=>{ const t=e.touches[0]; if(t){ lastX=t.clientX; lastY=t.clientY; } },{passive:true});
-  addEventListener('touchmove',e=>{ const t=e.touches[0]; if(t) trail(t.clientX,t.clientY,.06); },{passive:true});
+  addEventListener('touchmove',e=>{ if(calm(e)) return; const t=e.touches[0]; if(t) trail(t.clientX,t.clientY,.06); },{passive:true});
   document.addEventListener('mouseleave',()=>{lastX=null;});
   // bucle (se detiene cuando el agua queda en calma)
   let cleared=true;
