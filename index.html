@@ -77,7 +77,7 @@ h1,h2,h3{margin:0;font-weight:500;letter-spacing:-.035em;line-height:.98;text-wr
 .hero{position:relative;height:260vh}
 .hero-pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--ink)}
 #seq{position:absolute;inset:0;width:100%;height:100%}
-.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,9,11,.85) 0%,rgba(8,9,11,.35) 40%,rgba(8,9,11,0) 60%),linear-gradient(0deg,rgba(8,9,11,.9),rgba(8,9,11,0) 35%);pointer-events:none}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,9,11,.82),rgba(8,9,11,.55) 9%,rgba(8,9,11,0) 24%),linear-gradient(90deg,rgba(8,9,11,.85) 0%,rgba(8,9,11,.35) 40%,rgba(8,9,11,0) 60%),linear-gradient(0deg,rgba(8,9,11,.9),rgba(8,9,11,0) 35%);pointer-events:none}
 .hero-copy{position:absolute;left:max(24px,env(safe-area-inset-left,0px));right:max(24px,env(safe-area-inset-right,0px));bottom:calc(9vh + env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr);gap:2rem;align-items:end}
 .hero h1{font-size:clamp(3rem,8.2vw,8.4rem);font-weight:500}
 .hero h1 span{display:block;color:rgba(231,231,227,.42)}
@@ -490,11 +490,11 @@ footer{padding-block:6vh calc(3vh + env(safe-area-inset-bottom,0px));border-top:
   <!-- IMPRESIÓN 3D -->
   <section class="print light wrap" id="impresion-3d" aria-label="Impresión 3D">
     <div class="sec-head"><h2 class="rv pre">De lo digital a la realidad.</h2><p class="rv pre">Sumamos impresión 3D al estudio. Tú traes la idea, un boceto o la pieza que se rompió; nosotros la modelamos y la imprimimos sobre pedido.</p></div>
-    <div class="film rv pre"><video class="lazyvid" id="filmV" data-src="assets/impresion-3d.mp4" poster="assets/impresion-3d.jpg" muted loop playsinline preload="none" aria-label="Animación: una impresora 3D fabrica un corazón con nombres, un engrane y un servilletero que abre el menú de un restaurante en el celular"></video><button type="button" id="filmB">Pausar</button></div>
+    <div class="film rv pre"><video class="lazyvid" id="filmV" data-src="assets/impresion-3d-hd.mp4" data-src-m="assets/impresion-3d-m.mp4" poster="assets/impresion-3d-hd.jpg" muted loop playsinline preload="none" aria-label="Animación: una impresora 3D fabrica un corazón con nombres, un engrane y un servilletero que abre el menú de un restaurante en el celular"></video><button type="button" id="filmB">Pausar</button></div>
     <div class="makes">
-      <article class="make rv pre"><img src="assets/print-regalo.jpg" alt="Modelo 3D de un corazón rojo con los nombres Ana y Luis en relieve" width="1100" height="720" loading="lazy"><h3>Regalos con nombre</h3><p>Corazones, llaveros, letreros y figuras con los nombres, la fecha o la frase que tú quieras. Ya puedes apartar el tuyo para San Valentín, el 14 de febrero.</p><a class="link-arrow" href="https://wa.me/525535802844?text=Hola%20WMDES%2C%20quiero%20apartar%20un%20regalo%20personalizado%20en%20impresi%C3%B3n%203D%20para%20San%20Valent%C3%ADn." target="_blank" rel="noopener">Apartar mi regalo <span>→</span></a></article>
-      <article class="make rv pre"><img src="assets/print-pieza.jpg" alt="Modelo 3D de un engrane amarillo sobre la cama de la impresora" width="800" height="720" loading="lazy"><h3>Piezas a la medida</h3><p>Soportes, tapas, engranes y repuestos que ya no se consiguen, hechos a tus medidas.</p><a class="link-arrow" href="https://wa.me/525535802844?text=Hola%20WMDES%2C%20necesito%20una%20pieza%20a%20la%20medida%20en%20impresi%C3%B3n%203D.%20Les%20comparto%20fotos%20y%20medidas." target="_blank" rel="noopener">Cotizar mi pieza <span>→</span></a></article>
-      <article class="make rv pre"><img src="assets/print-marca.jpg" alt="Modelo 3D de un servilletero naranja con logotipo de restaurante" width="800" height="720" loading="lazy"><h3>Objetos para tu negocio</h3><p>Prototipos, exhibidores y artículos con tu logotipo, que también pueden conectarse a tu página.</p><a class="link-arrow" href="#restaurantes">Ver un ejemplo <span>→</span></a></article>
+      <article class="make rv pre"><img src="assets/print-regalo.jpg" alt="Modelo 3D de un corazón rojo con los nombres Ana y Luis en relieve" width="1650" height="1080" loading="lazy"><h3>Regalos con nombre</h3><p>Corazones, llaveros, letreros y figuras con los nombres, la fecha o la frase que tú quieras. Ya puedes apartar el tuyo para San Valentín, el 14 de febrero.</p><a class="link-arrow" href="https://wa.me/525535802844?text=Hola%20WMDES%2C%20quiero%20apartar%20un%20regalo%20personalizado%20en%20impresi%C3%B3n%203D%20para%20San%20Valent%C3%ADn." target="_blank" rel="noopener">Apartar mi regalo <span>→</span></a></article>
+      <article class="make rv pre"><img src="assets/print-pieza.jpg" alt="Modelo 3D de un engrane amarillo sobre la cama de la impresora" width="1200" height="1080" loading="lazy"><h3>Piezas a la medida</h3><p>Soportes, tapas, engranes y repuestos que ya no se consiguen, hechos a tus medidas.</p><a class="link-arrow" href="https://wa.me/525535802844?text=Hola%20WMDES%2C%20necesito%20una%20pieza%20a%20la%20medida%20en%20impresi%C3%B3n%203D.%20Les%20comparto%20fotos%20y%20medidas." target="_blank" rel="noopener">Cotizar mi pieza <span>→</span></a></article>
+      <article class="make rv pre"><img src="assets/print-marca.jpg" alt="Modelo 3D de un servilletero naranja con logotipo de restaurante" width="1200" height="1080" loading="lazy"><h3>Objetos para tu negocio</h3><p>Prototipos, exhibidores y artículos con tu logotipo, que también pueden conectarse a tu página.</p><a class="link-arrow" href="#restaurantes">Ver un ejemplo <span>→</span></a></article>
     </div>
   </section>
 
@@ -633,28 +633,48 @@ footer{padding-block:6vh calc(3vh + env(safe-area-inset-bottom,0px));border-top:
 
   /* ---------- Hero: secuencia robot → nave ---------- */
   const hero=document.getElementById('inicio'), seq=document.getElementById('seq'), sx=seq.getContext('2d'), copy=document.getElementById('heroCopy'), end=document.getElementById('heroEnd'), hint=document.getElementById('hint');
-  const NF=121, frames=new Array(NF); let last='';
-  const load=i=>{if(frames[i])return frames[i];const im=new Image();im.decoding='async';im.src='assets/seq/f'+String(i+1).padStart(3,'0')+'.webp';im.onload=()=>{last='';};frames[i]=im;return im;};
-  load(0); addEventListener('load',()=>{let i=1;(function nx(){for(let k=0;k<8&&i<NF;k++,i++)load(i);if(i<NF)setTimeout(nx,40);})();});
+  const NF=241, FPS=24, MOB=innerWidth<820, dir=MOB?'assets/hero/m/':'assets/hero/d/'; let last='', sp=0, pf=0, vf=0, tPrev=0;
+  const blobs=new Array(NF), bmp=new Map(), busy=new Set(), CAP=MOB?26:34;
+  // descarga por pasadas (1 de cada 16, 8, 4, 2 y todos): la animación responde desde el primer segundo y se va afinando
+  const queue=[]; {const seen=new Set(), net=navigator.connection||{}, min=(net.saveData||/2g|3g/.test(net.effectiveType||''))?2:1; for(let st=16;st>=min;st/=2)for(let i=0;i<NF;i+=st)if(!seen.has(i)){seen.add(i);queue.push(i);}}
+  const pull=()=>{const i=queue.shift(); if(i===undefined) return; fetch(dir+String(i+1).padStart(3,'0')+'.webp').then(r=>r.ok?r.blob():null).then(b=>{if(b){blobs[i]=b;last='';}}).catch(()=>{}).then(pull);};
+  for(let k=0;k<6;k++) pull();
+  // decodifica fuera del hilo principal los cuadros cercanos y suelta los lejanos
+  const dec=b=>window.createImageBitmap?createImageBitmap(b):new Promise((ok,no)=>{const im=new Image(),u=URL.createObjectURL(b);im.onload=()=>{URL.revokeObjectURL(u);ok(im);};im.onerror=no;im.src=u;});
+  function near(c,dirn){
+    for(let d=0;d<CAP*.7&&busy.size<4;d++) for(const i of d?[c+d*dirn,c-Math.ceil(d/2)*dirn]:[c]) if(i>=0&&i<NF&&blobs[i]&&!bmp.has(i)&&!busy.has(i)&&busy.size<4){busy.add(i);dec(blobs[i]).then(b=>{bmp.set(i,b);last='';}).catch(()=>{blobs[i]=null;}).then(()=>busy.delete(i));}
+    if(bmp.size>CAP){const far=[...bmp.keys()].sort((x,y)=>Math.abs(y-c)-Math.abs(x-c));while(bmp.size>CAP){const i=far.shift(),b=bmp.get(i);bmp.delete(i);if(b.close)b.close();}}
+  }
+  const pick=c=>{for(let d=0;d<NF;d++){if(bmp.has(c-d))return c-d;if(bmp.has(c+d))return c+d;}return -1;};
+  const amb=document.createElement('canvas'), ax=amb.getContext('2d'); amb.width=72; amb.height=32;
   const TP=[[0,0],[.18,1.9],[.28,3.0],[.5,6.0],[.62,7.6],[.86,10]];
-  const tAt=p=>{for(let i=1;i<TP.length;i++){if(p<=TP[i][0]){const[p0,t0]=TP[i-1],[p1,t1]=TP[i];return t0+(t1-t0)*(p-p0)/(p1-p0);}}return 10;};
-  let sw=0,sh=0; function size(){const d=Math.min(devicePixelRatio||1,2);sw=seq.clientWidth;sh=seq.clientHeight;seq.width=sw*d;seq.height=sh*d;sx.setTransform(d,0,0,d,0,0);last='';}
+  // curva monótona: el video acelera y frena sin tirones entre un tramo y otro
+  const tAt=(()=>{const n=TP.length,d=[],m=[];for(let i=0;i<n-1;i++)d[i]=(TP[i+1][1]-TP[i][1])/(TP[i+1][0]-TP[i][0]);m[0]=d[0];m[n-1]=0;for(let i=1;i<n-1;i++)m[i]=2*d[i-1]*d[i]/(d[i-1]+d[i]);
+    return p=>{if(p>=TP[n-1][0])return TP[n-1][1];let i=0;while(p>TP[i+1][0])i++;const h=TP[i+1][0]-TP[i][0],t=(p-TP[i][0])/h,t2=t*t,t3=t2*t;return (2*t3-3*t2+1)*TP[i][1]+(t3-2*t2+t)*h*m[i]+(3*t2-2*t3)*TP[i+1][1]+(t3-t2)*h*m[i+1];};})();
+  let sw=0,sh=0; function size(){const d=Math.min(devicePixelRatio||1,2);sw=seq.clientWidth;sh=seq.clientHeight;seq.width=sw*d;seq.height=sh*d;sx.setTransform(d,0,0,d,0,0);sx.imageSmoothingQuality='high';last='';}
   size(); addEventListener('resize',size);
-  const ok=im=>im&&im.complete&&im.naturalWidth;
   function drawHero(){
-    const r=hero.getBoundingClientRect(); if(r.bottom<0) return;
-    const p=prog(hero);
+    const r=hero.getBoundingClientRect(), now=performance.now(), dt=Math.min(.1,(now-tPrev)/1000); tPrev=now; if(r.bottom<0) return;
+    // el avance persigue al scroll con suavidad, también con el dedo
+    const goal=prog(hero); sp=reduce||Math.abs(goal-sp)>.6?goal:sp+(goal-sp)*(1-Math.exp(-dt*(lenis?16:11))); if(Math.abs(goal-sp)<.0004) sp=goal; const p=sp;
     copy.style.opacity=String(1-cl(p/.14)); copy.style.transform=`translateY(${-p*160}px)`; copy.style.visibility=p>.15?'hidden':'visible';
     hint.style.opacity=String(1-cl(p/.05));
     const e=cl((p-.78)/.06)*(1-cl((p-.94)/.06)); end.style.opacity=String(e);
     seq.style.opacity=String(1-cl((p-.9)/.1));
-    const ff=cl(tAt(p)*12,0,NF-1); let k=Math.floor(ff); const fr=ff-k; load(k); load(Math.min(NF-1,k+1));
-    while(k>0&&!ok(frames[k]))k--; const im=frames[k]; if(!ok(im)) return; const nx=frames[Math.min(NF-1,k+1)], bl=ok(nx)?fr:0;
-    const key=k+'|'+Math.round(bl*20)+'|'+sw; if(key===last) return; last=key;
+    let want=cl(tAt(p)*FPS,0,NF-1); if(p===goal) want=Math.round(want); // en reposo, un solo cuadro nítido
+    const dv=want-pf; if(dv) vf=Math.sign(dv); pf=Math.abs(dv)>40?want:pf+dv*(1-Math.exp(-dt*22)); if(Math.abs(want-pf)<.03) pf=want;
+    const c=Math.floor(pf), fr=pf-c; near(Math.round(pf),vf||1);
+    const both=bmp.has(c)&&(fr<.04||bmp.has(c+1)), k=both?c:pick(Math.round(pf)); if(k<0) return; const im=bmp.get(k), bl=both&&fr>=.04?fr:0, nx=bl?bmp.get(c+1):null;
+    const key=k+'|'+Math.round(bl*24)+'|'+sw+'|'+Math.round(p*3000); if(key===last) return; last=key;
     sx.clearRect(0,0,sw,sh);
-    const ar=im.naturalWidth/im.naturalHeight, zoom=1+.05*p; let h=sh*zoom,w=h*ar; if(w<sw*.62&&sw<820){w=sw*zoom;h=w/ar;} if(sw<820&&w<sw){w=sw;h=w/ar;}
-    const x0=(sw-w)/2,y0=(sh-h)/2; sx.drawImage(im,x0,y0,w,h); if(bl>.04){sx.globalAlpha=bl;sx.drawImage(nx,x0,y0,w,h);sx.globalAlpha=1;}
-    if(w<sw){sx.globalCompositeOperation='destination-out';let g=sx.createLinearGradient(x0,0,x0+w*.25,0);g.addColorStop(0,'#000');g.addColorStop(1,'rgba(0,0,0,0)');sx.fillStyle=g;sx.fillRect(x0-2,0,w*.25+2,sh);g=sx.createLinearGradient(x0+w,0,x0+w*.75,0);g.addColorStop(0,'#000');g.addColorStop(1,'rgba(0,0,0,0)');sx.fillStyle=g;sx.fillRect(x0+w*.75,0,w*.25+2,sh);sx.globalCompositeOperation='source-over';}
+    const ar=im.width/im.height, zoom=1+.05*p; let h=sh*zoom,w=h*ar; if(w<sw&&sw<820){w=sw*zoom;h=w/ar;}
+    const x0=(sw-w)/2,y0=(sh-h)/2; sx.drawImage(im,x0,y0,w,h); if(nx){sx.globalAlpha=bl;sx.drawImage(nx,x0,y0,w,h);sx.globalAlpha=1;}
+    if(w<sw){ // orillas difuminadas y el mismo espacio extendido a todo lo ancho
+      sx.globalCompositeOperation='destination-out';let g=sx.createLinearGradient(x0,0,x0+w*.25,0);g.addColorStop(0,'#000');g.addColorStop(1,'rgba(0,0,0,0)');sx.fillStyle=g;sx.fillRect(x0-2,0,w*.25+2,sh);g=sx.createLinearGradient(x0+w,0,x0+w*.75,0);g.addColorStop(0,'#000');g.addColorStop(1,'rgba(0,0,0,0)');sx.fillStyle=g;sx.fillRect(x0+w*.75,0,w*.25+2,sh);
+      // a cada lado se estira la orilla del cuadro en espejo, así la luz sigue sin corte
+      ax.globalCompositeOperation='source-over';ax.clearRect(0,0,72,32);ax.imageSmoothingQuality='high';ax.drawImage(im,24,0,24,32);const iw=im.width,ih=im.height,ew=iw*.16;ax.save();ax.scale(-1,1);ax.drawImage(im,0,0,ew,ih,-24,0,24,32);ax.drawImage(im,iw-ew,0,ew,ih,-72,0,24,32);ax.restore();
+      ax.globalCompositeOperation='destination-in';g=ax.createLinearGradient(0,0,72,0);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(.42,'#000');g.addColorStop(.58,'#000');g.addColorStop(1,'rgba(0,0,0,0)');ax.fillStyle=g;ax.fillRect(0,0,72,32);
+      sx.globalCompositeOperation='destination-over';sx.globalAlpha=.6;sx.drawImage(amb,x0-w,y0,w*3,h);sx.globalAlpha=1;sx.globalCompositeOperation='source-over';}
   }
 
   /* ---------- Manifiesto palabra por palabra ---------- */
@@ -680,7 +700,8 @@ footer{padding-block:6vh calc(3vh + env(safe-area-inset-bottom,0px));border-top:
   function drawWork(){ if(innerWidth<=900) return; const p=prog(work), extra=track.scrollWidth-innerWidth; track.style.transform=`translate3d(${-p*extra}px,0,0)`; wbar.style.width=(p*100)+'%'; }
 
   /* ---------- Videos ---------- */
-  const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;if(!reduce)v.play().catch(()=>{});}else v.pause();}),{rootMargin:'200px'});
+  const vsrc=v=>innerWidth<820&&v.dataset.srcM||v.dataset.src;
+  const vio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src)v.src=vsrc(v);if(!reduce)v.play().catch(()=>{});}else v.pause();}),{rootMargin:'200px'});
   document.querySelectorAll('.lazyvid').forEach(v=>vio.observe(v));
 
   /* ---------- Servicios: letras que se rompen y tarjetas que flotan ---------- */
@@ -751,7 +772,7 @@ footer{padding-block:6vh calc(3vh + env(safe-area-inset-bottom,0px));border-top:
   /* ---------- Impresión 3D: pausa del video ---------- */
   (function(){const v=document.getElementById('filmV'),b=document.getElementById('filmB');let held=reduce;
     const lab=()=>b.textContent=v.paused?'Reproducir':'Pausar'; v.addEventListener('play',()=>{if(held)v.pause();lab();}); v.addEventListener('pause',lab); lab();
-    b.addEventListener('click',()=>{if(!v.src)v.src=v.dataset.src;held=!v.paused;if(held)v.pause();else v.play().catch(()=>{});});})();
+    b.addEventListener('click',()=>{if(!v.src)v.src=vsrc(v);held=!v.paused;if(held)v.pause();else v.play().catch(()=>{});});})();
 
   /* ---------- Restaurantes: demostración mesa → cocina ---------- */
   const resto={pulse:0,obj:0};
